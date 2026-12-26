@@ -49,4 +49,4 @@ Then package `classes/` with `src/main/resources/` into a JAR.
 
 ## License
 
-MIT
+Apache-2.0 (see LICENSE)
